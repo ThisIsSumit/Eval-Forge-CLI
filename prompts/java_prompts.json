@@ -1,0 +1,118 @@
+[
+  {
+    "id": "p001",
+    "prompt": "Write a Java method to reverse a linked list iteratively.",
+    "expected_concepts": ["iterative", "prev", "null check"],
+    "test_cases": [
+      { "input": "1->2->3->null", "expected": "3->2->1->null" },
+      { "input": "null", "expected": "null" }
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "p002",
+    "prompt": "Write a Java method to check if a string is a palindrome. Handle null and empty string.",
+    "expected_concepts": ["two pointer", "null check", "empty check"],
+    "test_cases": [
+      { "input": "racecar", "expected": "true" },
+      { "input": "hello",   "expected": "false" },
+      { "input": "",        "expected": "true" },
+      { "input": "null",    "expected": "false" }
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": "p003",
+    "prompt": "Write a Java method that returns the nth Fibonacci number using dynamic programming.",
+    "expected_concepts": ["dp array", "bottom-up", "base case"],
+    "test_cases": [
+      { "input": "0",  "expected": "0" },
+      { "input": "1",  "expected": "1" },
+      { "input": "10", "expected": "55" }
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": "p004",
+    "prompt": "Write a Java method to find the first non-repeating character in a string. Return -1 if none exists. Handle null and empty input.",
+    "expected_concepts": ["LinkedHashMap", "frequency count", "null check"],
+    "test_cases": [
+      { "input": "leetcode",  "expected": "0" },
+      { "input": "aabb",      "expected": "-1" },
+      { "input": "",          "expected": "-1" },
+      { "input": "null",      "expected": "-1" }
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": "p005",
+    "prompt": "Write a Java method to perform binary search on a sorted integer array. Return the index of the target or -1 if not found. Handle null and empty arrays.",
+    "expected_concepts": ["mid calculation", "left right pointers", "null check"],
+    "test_cases": [
+      { "input": "[1,3,5,7,9], target=5", "expected": "2" },
+      { "input": "[1,3,5,7,9], target=4", "expected": "-1" },
+      { "input": "[], target=1",          "expected": "-1" },
+      { "input": "null, target=1",        "expected": "-1" }
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": "p006",
+    "prompt": "Write a Java method to detect a cycle in a linked list using Floyd's algorithm.",
+    "expected_concepts": ["slow pointer", "fast pointer", "null check"],
+    "test_cases": [
+      { "input": "1->2->3->2 (cycle)", "expected": "true" },
+      { "input": "1->2->3->null",      "expected": "false" },
+      { "input": "null",               "expected": "false" }
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "p007",
+    "prompt": "Write a Java method to find the maximum subarray sum using Kadane's algorithm. Handle null and empty arrays.",
+    "expected_concepts": ["currentMax", "globalMax", "null check"],
+    "test_cases": [
+      { "input": "[-2,1,-3,4,-1,2,1,-5,4]", "expected": "6" },
+      { "input": "[-1,-2,-3]",               "expected": "-1" },
+      { "input": "[]",                        "expected": "0" },
+      { "input": "null",                      "expected": "0" }
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "p008",
+    "prompt": "Write a Java method to check if two strings are anagrams of each other. Handle null and empty strings.",
+    "expected_concepts": ["frequency array", "null check", "length check"],
+    "test_cases": [
+      { "input": "anagram, nagaram", "expected": "true" },
+      { "input": "rat, car",         "expected": "false" },
+      { "input": ", ",               "expected": "true" },
+      { "input": "null, abc",        "expected": "false" }
+    ],
+    "difficulty": "easy"
+  },
+  {
+    "id": "p009",
+    "prompt": "Write a Java method to validate balanced parentheses in a string containing '(', ')', '{', '}', '[', ']'. Handle null and empty input.",
+    "expected_concepts": ["stack", "null check", "empty check"],
+    "test_cases": [
+      { "input": "()[]{}",  "expected": "true" },
+      { "input": "(]",      "expected": "false" },
+      { "input": "",        "expected": "true" },
+      { "input": "null",    "expected": "false" }
+    ],
+    "difficulty": "medium"
+  },
+  {
+    "id": "p010",
+    "prompt": "Write a Java method to find all pairs in an integer array that sum to a given target. Return a list of pairs. Handle null and empty arrays.",
+    "expected_concepts": ["HashSet", "complement", "null check"],
+    "test_cases": [
+      { "input": "[1,2,3,4,5], target=5", "expected": "[[1,4],[2,3]]" },
+      { "input": "[1,2,3], target=10",    "expected": "[]" },
+      { "input": "[], target=5",          "expected": "[]" },
+      { "input": "null, target=5",        "expected": "[]" }
+    ],
+    "difficulty": "medium"
+  }
+]
